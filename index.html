@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kuis SIK</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <h2>Sistem Antrean Klinik</h2>
+
+    <div class="card">
+        <input type="text" id="nama" placeholder="Nama Pasien">
+
+        <select id="poli">
+            <option value="">Pilih Poli</option>
+            <option>Umum</option>
+            <option>Gigi</option>
+            <option>Anak</option>
+        </select>
+
+        <button onclick="tambahPasien()">Tambah Pasien</button>
+    </div>
+
+    <h3 id="jumlah">Jumlah Pasien Menunggu : 0</h3>
+
+    <table>
+        <thead>
+            <tr>
+                <th>No</th>
+                <th>Nama</th>
+                <th>Poli</th>
+                <th>Status</th>
+                <th>Aksi</th>
+            </tr>
+        </thead>
+
+        <tbody id="tbody">
+            <tr>
+                <td>1</td>
+                <td>Andi Saputra</td>
+                <td>Umum</td>
+                <td><span class="status-menunggu">Menunggu</span></td>
+                <td>
+                    <button class="btn-proses">Proses</button>
+                    <button class="btn-hapus">Hapus</button>
+                </td>
+            </tr>
+
+            <tr>
+                <td>2</td>
+                <td>Siti Nurhaliza</td>
+                <td>Gigi</td>
+                <td><span class="status-dipanggil">Dipanggil</span></td>
+                <td>
+                    <button class="btn-hapus">Hapus</button>
+                </td>
+            </tr>
+
+            <tr>
+                <td>3</td>
+                <td>Budi Santoso</td>
+                <td>Anak</td>
+                <td><span class="status-selesai">Selesai</span></td>
+            </tr>
+        </tbody>
+
+    </table>
+    <script>
+        let pasien = [];
+
+        function tambahPasien() {
+
+        }
+
+        function tampilkanData() {
+
+        }
+
+        function ubahStatus(index) {
+
+        }
+
+        function hapusPasien(index) {
+
+        }
+
+        function updateJumlahMenunggu() {
+
+        }
+    </script>
+</body>
+
+</html>
